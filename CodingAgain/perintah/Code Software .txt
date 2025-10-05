@@ -1,0 +1,6 @@
+Code Software :
+
+1. Vscode
+2. Node.Js
+3. Github/Git for push
+4. Python
